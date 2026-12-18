@@ -1,60 +1,32 @@
-## Hi there 👋
+## Hi, I'm Tomer 👋
 
-I'm passionate about data and education, working on exciting projects that drive innovation in higher education.
+Freelance data engineer in Dutch higher education. I build pipelines that pull data from APIs and source systems, combine it, and make it ready for dashboards and research, with attention to data quality, reproducibility and documentation people can hand over.
 
-### About Me
+### What I do
 
-- 🎓 I work at Education Analytics at [Vrije Universiteit Amsterdam](https://www.vu.nl/en/).
-- 🚀 Also involved with [Npuls](https://npuls.nl/) in a pilot to create data products for higher education in the Netherlands.
-- 🧑‍🤝‍🧑 Member of the [Vusaverse GitHub organization](https://github.com/vusaverse) and [CEDANL GitHub organization](https://github.com/cedanl).
+- 🏗️ Data pipelines and ETL (Python, R, SQL), APIs and JSON, Microsoft Fabric / Power BI, Azure, Docker, Kubernetes/Helm/FluxCD, GitHub Actions
+- 🎓 Since 2024 at [SURF Npuls CEDA](https://github.com/cedanl): open-source data products for Dutch education institutions
+- 🏛️ 2022–2026 data engineer at the Education Analytics team of [Vrije Universiteit Amsterdam](https://www.vu.nl/en/) ([vusaverse](https://github.com/vusaverse))
 
-### Projects I'm Proud Of
+### Projects
 
-Here are some cool projects I've worked on:
+- **[1cijferho](https://github.com/cedanl/1cijferho)**: fast, careful processing of 1CijferHO data for education analysis and research (main contributor)
+- **[mbo-bekostiging-bestanden](https://github.com/cedanl/mbo-bekostiging-bestanden)**: reads DUO mbo funding files into clean, research-ready data (main developer)
+- **[onderwijsdata-chat](https://github.com/cedanl/onderwijsdata-chat)**: chat with open Dutch education data through REST APIs
+- **[studentprognose](https://github.com/cedanl/studentprognose)**: forecasting student intake from Studielink data (contributor)
+- **[polyglotr](https://github.com/Tomeriko96/polyglotr)**: R package to translate text
+- **[vvcanvas](https://github.com/vusaverse/vvcanvas)** and **[vvtableau](https://github.com/vusaverse/vvtableau)**: R packages for the Canvas LMS and Tableau Server REST APIs
 
-- **[polyglotr](https://github.com/Tomeriko96/polyglotr)**: An R package to translate text. 
-- **[Streamlit App Template](https://github.com/cedanl/streamlit-app-template)**: A production-ready template for building scalable Streamlit applications.
-- **[Docker 1cho](https://github.com/cedanl/docker_1cho)**: A Docker image which prepares raw 1cho files, simplifying data processing.
-- **[vvcanvas](https://github.com/vusaverse/vvcanvas)**: An R package to interact with the Canvas LMS API, facilitating data retrieval and analysis.
-- **[vvtableau](https://github.com/vusaverse/vvtableau)**: An R interface for interacting with Tableau Server using the Tableau REST API.
+### Talks
 
+[DAIR](https://github.com/Tomeriko96/slidev-DAIR) (Nov 2025, Oct 2026), SURF Onderwijsdagen (Nov 2026)
 
-### Let's Connect
+### Accounts
 
-- 💬 Ask me about data science, higher education, and collaboration opportunities.
-- 📫 How to reach me: [Email](mailto:t.iwan@vu.nl)
-- ⚡ Fun fact: I love exploring new technologies and applying them to solve real-world problems.
-
-#### Accounts
-
-- **Personal account**
-
-[![](https://github.com/Tomeriko96.png?size=50)](https://github.com/Tomeriko96)
+- **Personal account** (this one)
 
 [![Tomeriko96's GitHub stats](https://github-readme-stats.vercel.app/api?username=Tomeriko96)](https://github.com/anuraghazra/github-readme-stats)
 
-
-- **VU work account**
-
-[![](https://github.com/tin900.png?size=50)](https://github.com/tin900)
+- **Previous (VU) work account**: [tin900](https://github.com/tin900)
 
 [![tin900's GitHub stats](https://github-readme-stats.vercel.app/api?username=tin900)](https://github.com/anuraghazra/github-readme-stats)
-
-
-
-
-
-<!--
-**Tomeriko96/Tomeriko96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
